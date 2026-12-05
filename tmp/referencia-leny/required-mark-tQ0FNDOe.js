@@ -1,0 +1,1 @@
+import{j as e}from"./index-BfJ1V1wC.js";function r(){return e.jsx("span",{className:"text-destructive ml-0.5","aria-hidden":"true",children:"*"})}function a({className:s=""}){return e.jsxs("p",{className:`text-xs text-muted-foreground ${s}`,children:["Los campos marcados con ",e.jsx("span",{className:"text-destructive",children:"*"})," son obligatorios."]})}export{r as R,a};

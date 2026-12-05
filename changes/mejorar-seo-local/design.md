@@ -1,0 +1,20 @@
+## Diagnóstico del repositorio
+
+Revisión del 22 de noviembre de 2026. Se inspeccionaron el HTML generado por Vite, las rutas de React, la landing y la configuración de Nginx. No se confirmó el dominio público canónico ni se dispuso de Search Console o del Perfil de Empresa. La indexación, el posicionamiento, el tráfico y el rendimiento real quedan sin medir.
+
+| Área | Observación | Prioridad |
+| --- | --- | --- |
+| Búsqueda local | El HTML declara español, título y descripción. El título usa la marca y un eslogan, y la descripción todavía habla de «Prototipo de reservas y gestión». Ninguno menciona Cáceres. El titular visible de la portada es de marca y la ciudad aparece en la consulta del mapa. | Alta |
+| HTML inicial | El build entrega un `#root` vacío. React monta la landing y consulta `/api/public/business` para el catálogo, el horario y el contacto. Google puede renderizar JavaScript. Conviene comprobar el resultado y que el contenido local esencial esté disponible desde la respuesta inicial. | Alta |
+| Indexación y rutas | No se encontraron canonical, `robots.txt`, `sitemap.xml` ni `noindex` por ruta. Nginx sirve el mismo HTML para las rutas de aplicación y para rutas desconocidas. Una pantalla de error con respuesta 200 puede producir un *soft 404*. | Alta |
+| Información del negocio | Hay horario, enlace de llamada, WhatsApp y mapa. El teléfono y la dirección se retiraron del bloque de texto junto al horario. Falta `LocalBusiness` en JSON-LD y queda por verificar qué datos públicos son coherentes entre la web y el Perfil de Empresa. | Alta |
+| Rendimiento y presentación | La imagen del logotipo es local, las pantallas se cargan por rutas, Nginx cachea los recursos con hash y el mapa tiene carga diferida. Fuentes externas, JavaScript inicial, logotipo y carga de datos son candidatos a medir. Tampoco se encontraron etiquetas Open Graph para las vistas previas al compartir. | Medir primero |
+
+## Enfoque propuesto
+
+1. Confirmar el dominio HTTPS y registrar la situación inicial en Search Console. Priorizar `/` como única página de captación mientras el catálogo sea una sección de la landing. Definir canonical, redirecciones de dominios alternativos cuando proceda y sitemap de las URLs públicas. Mantener accesibles al rastreo las rutas que deban comunicar `noindex` y conservar sus controles de acceso.
+2. Revisar el título, la descripción y una línea visible de la portada para mencionar de forma natural «peluquería para perros y gatos en Cáceres». Conservar el titular y la composición de marca. Publicar servicios reales y usar los datos vigentes del negocio. Probar primero el prerenderizado de la landing para servir nombre, ciudad y actividad en el HTML inicial, con actualización de catálogo y horario desde la API. Valorar SSR si la actualización de contenido indexable exige renderizar en cada petición.
+3. Añadir `LocalBusiness` con nombre, URL, dirección, teléfono y horarios confirmados y coherentes con la web. Evaluar una presentación discreta de la ubicación y el teléfono en la página sin recuperar el bloque de texto retirado junto al horario. Verificar la ficha de Google, su enlace a la web y la coherencia de los datos bajo control del negocio.
+4. Medir antes de optimizar. Tomar una referencia móvil de LCP, INP y CLS con datos de campo si existen. Usar pruebas de laboratorio para diagnosticar la carga y registrar por separado cuándo no haya datos de campo. Usar como referencia LCP ≤ 2,5 s, INP ≤ 200 ms y CLS ≤ 0,1 en el percentil 75 de visitas.
+
+Fuentes oficiales consultadas. [SEO en JavaScript](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [SEO para desarrolladores](https://developers.google.com/search/docs/fundamentals/get-started-developers), [Datos estructurados de negocios locales](https://developers.google.com/search/docs/appearance/structured-data/local-business), [Posicionamiento local y Perfil de Empresa](https://support.google.com/business/answer/7091?hl=es), [Core Web Vitals](https://web.dev/articles/vitals).

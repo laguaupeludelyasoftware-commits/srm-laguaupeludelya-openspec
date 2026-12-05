@@ -1,0 +1,62 @@
+schema: spec-driven
+context: |
+  Proyecto: La Guaupelu de Lya, reservas y gestión de peluquería de mascotas.
+  Leer openspec/exploracion-inicial.md y openspec/decisiones-arquitectura.md.
+  Revisar openspec/analisis-arquetipo-backend.md para el estado del código generado.
+  Leer openspec/decisiones-acceso-clientes.md para registro, roles y primera reserva.
+  Leer openspec/alcance-mvp.md para las últimas decisiones de alcance.
+  Aplicar openspec/criterios-calidad-codigo.md en backend y frontend.
+  Documentación en español: Javadoc correcto en Java y JSDoc/TSDoc en frontend;
+  explicar propósito, contrato y motivos de métodos/funciones, sin ruido redundante.
+  Código claro, responsabilidades concretas, funciones de complejidad contenida,
+  separación por dominios y documentación actualizada con cada cambio.
+  Si cambia el comportamiento, actualizar la spec aplicable y registrar el
+  motivo en las decisiones o el diseño correspondiente.
+  MVP con una profesional (dueña); gestión de personal fuera, ampliable a futuro.
+  Perros y gatos inicialmente; especies, catálogo, tarifas y horarios configurables.
+  Reservas confirmadas automáticamente; dueña puede rechazarlas con motivo visible.
+  Panel operativo completo e historial de tratamientos; landing con contenido.
+  Prioridad móvil para clientes e iPad para dueña; preservar composición de PC.
+  Reintentos iniciales aprobados: tras primera cancelación en plazo puede reservar;
+  tras segunda, cancelación tardía o no presentación requiere revisión de dueña.
+  Cancelación por negocio no consume intentos. Antelación inicial 8 horas,
+  ajustable por dueña; política y estado del cliente visibles en panel.
+  Directorios del producto: srm-laguaupeludelya-api y srm-laguaupeludelya-web.
+  Una aplicación web pública/privada; backend monolito modular compartido.
+  Backend: Java 21, Spring Boot 3, JPA/Hibernate, Lombok y records para API.
+  H2 en desarrollo local; PostgreSQL en Railway posteriormente.
+  Registro propio con correo/contraseña, sin Google. En la fase inicial se permite
+  reservar con el correo pendiente; la verificación por correo queda para una fase posterior.
+  Roles OWNER, STAFF, USER_APP (Cliente en interfaz) y DEVELOPER;
+  permisos detallados pendientes. Validación presencial separada del rol y correo.
+  Cliente pendiente: una sola cita futura activa entre todas sus mascotas;
+  casos de reprogramación y cambios de política por concretar.
+  Alta por dueña validada con invitación.
+  Frontend acordado: React, TypeScript,
+  Vite, React Router, Tailwind CSS, shadcn/ui, TanStack Query y Motion.
+  Un repositorio con frontend/backend separados. Despliegue inicial en Railway.
+  Dirección visual: coqueta, mona y bonita, con detalles caninos y animaciones
+  discretas; accesibilidad, movimiento reducido y claridad en gestión.
+  Facturación excluida del MVP; cobros e indicadores económicos pendientes.
+  No asumir resueltas las dudas de negocio ni fijar tarifas del PDF en código.
+  Consultar las specs vigentes para distinguir el comportamiento implementado
+  de las decisiones pendientes.
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours

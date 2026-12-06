@@ -116,6 +116,16 @@ El cliente SHALL poder solicitar una cita en tres pasos: mascota existente, serv
 - **THEN** el resumen muestra la mascota, el servicio, los extras, el precio o rango, la duración y la fecha y hora en cuanto están disponibles.
 - **AND** al volver a un paso se mantienen las elecciones. Cambiar mascota, servicio o extras invalida la hora seleccionada y recalcula la disponibilidad con los datos actuales.
 
+#### Scenario: Catálogo de servicios paginado
+
+- **WHEN** la mascota tiene más de cuatro servicios compatibles que se pueden reservar online
+- **THEN** la web los presenta en páginas de cuatro, con navegación y número de página. Si hay un servicio preseleccionado, la primera vista muestra su página.
+
+#### Scenario: Aviso por cancelación desde el negocio
+
+- **WHEN** la dueña cancela una cita o rechaza una solicitud pendiente
+- **THEN** el cliente puede consultar el estado en «Mis citas». Si tiene una dirección de correo registrada, el sistema le envía los datos de la cita cancelada. El motivo se muestra y se incluye en el correo cuando se ha indicado.
+
 ### Requirement: Disponibilidad según la agenda
 
 El sistema SHALL calcular la disponibilidad con el horario semanal de la dueña, las excepciones de fecha, las ocupaciones de la agenda y la duración del servicio con sus extras.

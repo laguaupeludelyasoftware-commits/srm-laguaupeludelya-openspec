@@ -243,6 +243,26 @@ El panel SHALL pedir confirmación expresa antes de retirar una ficha de cliente
 - **WHEN** quedan citas activas, incluidas solicitudes pendientes, o una iguala sin archivar utiliza el servicio como referencia
 - **THEN** el panel pide resolver las citas o cambiar las referencias antes de archivar
 
+### Requirement: Retirada de extras y aviso de cancelación
+
+El panel SHALL permitir retirar un extra del catálogo y conservarlo en el historial de las citas que lo incluyeron.
+
+#### Scenario: Extra sin solicitudes pendientes
+
+- **WHEN** la dueña confirma la retirada y no hay solicitudes futuras pendientes que tengan seleccionado el extra
+- **THEN** el extra desaparece del catálogo y de las nuevas reservas. Las citas ya confirmadas conservan el extra y sus condiciones.
+
+#### Scenario: Extra en solicitudes futuras pendientes
+
+- **WHEN** existen solicitudes futuras pendientes que tienen seleccionado el extra
+- **THEN** el panel muestra las solicitudes afectadas antes de confirmar la retirada.
+- **AND** si la dueña confirma, el sistema retira el extra, cancela esas solicitudes, las quita de la agenda y conserva el historial con el motivo. Si la lista de solicitudes cambia antes de confirmar, la dueña debe revisar el nuevo impacto.
+
+#### Scenario: Correo tras una cancelación del negocio
+
+- **WHEN** la dueña cancela una cita, rechaza una solicitud o confirma la retirada de un extra que cancela solicitudes pendientes
+- **THEN** se guarda un aviso por correo para cada cliente afectado con dirección registrada, con el servicio, la mascota, la fecha y la hora. Si la dueña indica un motivo, el correo lo incluye. Las cancelaciones por retirada de un extra incluyen el motivo automáticamente. El sistema reintenta los envíos fallidos.
+
 ### Requirement: Reserva online con correo pendiente durante la primera fase
 La aplicación SHALL permitir reservar a clientes con sesión en todos los entornos, incluido producción, aunque tengan el correo pendiente. El backend SHALL verificar la titularidad de la mascota, el servicio publicado, el tramo comercial y la disponibilidad al confirmar.
 

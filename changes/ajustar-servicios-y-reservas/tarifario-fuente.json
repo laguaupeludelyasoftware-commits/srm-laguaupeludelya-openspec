@@ -1,0 +1,395 @@
+{
+  "formato": "filas-fuente-v1",
+  "documento": "Tarifas_y_Tiempos_de_Peluquería_Canina.pdf",
+  "estado": "pendiente-de-convertir-en-reglas-del-catalogo",
+  "notaDelPdf": "Las tarifas y duraciones mostradas son orientativas según el peso y el tipo de manto. El precio y el tiempo final pueden variar dentro de la horquilla indicada según el volumen de pelo, el comportamiento del animal o el estado del manto (nudos o exceso de muda).",
+  "filas": [
+    {
+      "idFuente": "P1-T1-F1",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Tipo de manto": "Pelo corto",
+        "Precio": "20 €",
+        "Duración": "45 min",
+        "Razas incluidas (de tu listado)": "Bulldog Francés, Carlino, Chihuahua, Galgo Italiano, Grifón de Bruselas, Mestizo pequeño (pelo corto), Pinscher, Podenco pequeño, Ratonero de Praga, Teckel de pelo corto."
+      }
+    },
+    {
+      "idFuente": "P1-T1-F2",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Tipo de manto": "Pelo medio / largo o doble capa",
+        "Precio": "22 € - 26 €",
+        "Duración": "1 h",
+        "Razas incluidas (de tu listado)": "Bichón Boloñés, Bichón Frisé, Bichón Habanero, Bichón Maltés, Boston Terrier, Caniche Toy, Fox Terrier, Jack Russell, Mestizo pequeño (doble capa), Pomerania (26 €), Schnauzer Mini, Scottish Terrier, Shih Tzu, Teckel pelo largo/duro (22 €), West Highland Terrier, Yorkshire Terrier / Toy."
+      }
+    },
+    {
+      "idFuente": "P1-T1-F3",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Tipo de manto": "Pelo corto",
+        "Precio": "25 € - 28 €",
+        "Duración": "1 h",
+        "Razas incluidas (de tu listado)": "Basset Hound (28 €), Beagle (25 €), Bull Terrier (25 €), Bulldog Inglés (26 €), Galgo (26 €), Podenco mediano."
+      }
+    },
+    {
+      "idFuente": "P1-T1-F4",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Tipo de manto": "Pelo largo o doble capa",
+        "Precio": "28 € - 35 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "Border Collie corto (30 €), Border Collie medio/largo (35 €), Bretón (30 €), Caniche Mediano (25 €), Cocker Spaniel / Americano (25 €), Corgi (30 €), Mestizo mediano / doble capa (30 € - 35 €), Pastor Belga Lakenois (30 €), Perro de Aguas (28 €), Schnauzer Mediano (25 €), Shiba Inu (30 €)."
+      }
+    },
+    {
+      "idFuente": "P1-T1-F5",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Grande 25 kg - 40 kg",
+        "Tipo de manto": "Pelo corto",
+        "Precio": "28 € - 35 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "American Stanford / Pitbull (28 €), Bloodhound (30 €), Boxer (30 €), Braco de Weimar (30 €), Bullmastiff (30 €), Dálmata (30 €), Dóberman (35 €), Dogo Argentino (35 €), Dogo de Burdeos (35 €), Foxhound (30 €), Labrador Retriever (30 €), Podenco grande (30 €), Presa Canario (35 €), Rottweiler (35 €), Shar Pei (30 €)."
+      }
+    },
+    {
+      "idFuente": "P1-T1-F6",
+      "pagina": 1,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Grande 25 kg - 40 kg",
+        "Tipo de manto": "Pelo largo / doble capa Golden Retriever",
+        "Precio": "33 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "Golden Retriever (33 € con arreglo)."
+      }
+    },
+    {
+      "idFuente": "P2-T1-F1",
+      "pagina": 2,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Grande 25 kg - 40 kg",
+        "Tipo de manto": "Pelo largo o doble capa",
+        "Precio": "30 € - 45 €",
+        "Duración": "2 h",
+        "Razas incluidas (de tu listado)": "Airedale Terrier (30 €), Bobtail (45 €), Caniche Grande (40 €), Galgo Afgano (40 €), Gran Danés (40 €), Husky Siberiano (43 €), Kerry Blue Terrier (40 €), Mestizo grande / doble capa (35 € - 40 €), Pastor Alemán (40 €), Pastor Australiano (35 €), Pastor Belga Groenendael / Malinois / Tervueren (35 €), Pastor Catalán (35 €), Pastor de Brie (40 €), Pastor Suizo (35 €), Schnauzer Gigante (35 €), Scott Collie (30 €), Setter (35 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T1-F2",
+      "pagina": 2,
+      "seccion": "Baño y Arreglo",
+      "celdas": {
+        "Tamaño / Peso": "Perro Gigante / Nórdico Más de 40 kg",
+        "Tipo de manto": "Doble capa densa / Gigante",
+        "Precio": "50 € - 70 €",
+        "Duración": "3 h",
+        "Razas incluidas (de tu listado)": "Akita Inu (50 €), Alaskan Malamute (70 €), Chow Chow (55 €), Dogo del Tíbet (60 €), Mastín de los Alpes / Español / Napolitano / Suizo (60 €), Samoyedo (55 €), San Bernardo (60 €), Terranova (55 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F1",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Tipo de arreglo": "Mini / Toy (-3 kg) o arreglo corto",
+        "Precio": "28 € - 30 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "Shih Tzu (30 €), Yorkshire Toy -2 kg (28 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F2",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Tipo de arreglo": "Corte estándar (máquina / tijera)",
+        "Precio": "33 € - 35 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "Bichón Boloñés (33 €), Bichón Habanero (33 €), Bichón Maltés (33 €), Fox Terrier (33 €), Grifón de Bruselas (35 €), Jack Russell (33 €), Mestizo pequeño (33 €), Schnauzer Mini (33 €), Scottish Terrier (35 €), Teckel pelo largo/duro (33 €), West Highland Terrier (33 €), Yorkshire Terrier (33 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F3",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Tipo de arreglo": "Arreglo de tijera y volumen",
+        "Precio": "33 € - 35 €",
+        "Duración": "2 h",
+        "Razas incluidas (de tu listado)": "Bichón Frisé (33 €), Caniche (35 €), Pomerania con tijera (35 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F4",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Tipo de arreglo": "Corte estándar Perro de Aguas",
+        "Precio": "35 €",
+        "Duración": "1 h 30 min",
+        "Razas incluidas (de tu listado)": "Perro de Aguas corto/medio (35 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F5",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Tipo de arreglo": "Corte completo (máquina / tijera)",
+        "Precio": "33 € - 45 €",
+        "Duración": "1 h 45 min",
+        "Razas incluidas (de tu listado)": "Airedale Terrier (35 €), Bretón (35 €), Cocker Spaniel / Americano (40 € - 45 €), Mestizo mediano (40 €), Schnauzer Mediano (33 €), Shiba Inu (35 €)."
+      }
+    },
+    {
+      "idFuente": "P2-T2-F6",
+      "pagina": 2,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Tipo de arreglo": "Arreglo de volumen / manto largo",
+        "Precio": "40 € - 45 €",
+        "Duración": "2 h 30 min",
+        "Razas incluidas (de tu listado)": "Caniche Mediano (40 €), Perro de Aguas largo (45 €)."
+      }
+    },
+    {
+      "idFuente": "P3-T1-F1",
+      "pagina": 3,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Grande 25 kg - 40 kg",
+        "Tipo de arreglo": "Corte completo (máquina / tijera)",
+        "Precio": "45 € - 55 €",
+        "Duración": "2 h 30 min",
+        "Razas incluidas (de tu listado)": "Bobtail (50 €), Caniche Grande (45 €), Galgo Afgano (45 €), Kerry Blue Terrier (50 €), Mestizo grande / doble capa (45 € - 50 €), Pastor de Brie (55 €), Schnauzer Gigante (50 €)."
+      }
+    },
+    {
+      "idFuente": "P3-T1-F2",
+      "pagina": 3,
+      "seccion": "Baño y Corte",
+      "celdas": {
+        "Tamaño / Peso": "Perro Gigante Más de 40 kg",
+        "Tipo de arreglo": "Corte / Arreglo manto denso",
+        "Precio": "60 € - 75 €",
+        "Duración": "3 h",
+        "Razas incluidas (de tu listado)": "Chow Chow (75 €) y perros gigantes de manto largo que requieran corte completo."
+      }
+    },
+    {
+      "idFuente": "P3-T2-F1",
+      "pagina": 3,
+      "seccion": "Baño y Stripping",
+      "celdas": {
+        "Tamaño / Peso": "Perro Pequeño Hasta 10 kg",
+        "Servicio": "Baño + Stripping",
+        "Precio": "40 € - 45 €",
+        "Duración": "1 h 30 min - 1 h 45 min",
+        "Razas incluidas (de tu listado)": "Fox Terrier (45 €), Grifón de Bruselas (45 €), Jack Russell (43 €), Mestizo pequeño pelo duro (45 €), Schnauzer Mini (40 €), Scottish Terrier (45 €), Teckel pelo duro (40 €), West Highland Terrier (40 €)."
+      }
+    },
+    {
+      "idFuente": "P3-T2-F2",
+      "pagina": 3,
+      "seccion": "Baño y Stripping",
+      "celdas": {
+        "Tamaño / Peso": "Perro Mediano 10 kg - 25 kg",
+        "Servicio": "Baño + Stripping",
+        "Precio": "40 € - 50 €",
+        "Duración": "2 h 15 min",
+        "Razas incluidas (de tu listado)": "Airedale Terrier (40 €), Cocker Spaniel / Americano (50 €), Mestizo mediano pelo duro (45 €), Schnauzer Mediano (40 €)."
+      }
+    },
+    {
+      "idFuente": "P3-T2-F3",
+      "pagina": 3,
+      "seccion": "Baño y Stripping",
+      "celdas": {
+        "Tamaño / Peso": "Perro Grande Más de 25 kg",
+        "Servicio": "Baño + Stripping",
+        "Precio": "55 € - 60 €",
+        "Duración": "3 h 30 min (mín.)",
+        "Razas incluidas (de tu listado)": "Galgo Afgano (55 €), Schnauzer Gigante (60 €)."
+      }
+    },
+    {
+      "idFuente": "P3-T3-F1",
+      "pagina": 3,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Baño (Pelo corto o sin corte)",
+        "Tamaño": "Pequeño (-10 kg)",
+        "Precio": "18 €",
+        "Razas incluidas (de tu listado)": "Bulldog Francés, Carlino, Chihuahua, Galgo Italiano, Pinscher, Podenco peq., Ratonero de Praga, Teckel corto."
+      }
+    },
+    {
+      "idFuente": "P3-T3-F2",
+      "pagina": 3,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Baño (Pelo corto o sin corte)",
+        "Tamaño": "Mediano (10-25 kg)",
+        "Precio": "20 € - 26 €",
+        "Razas incluidas (de tu listado)": "Beagle (20 €), Bull Terrier (20 €), Basset Hound (22 €), Bulldog Inglés (22 €), Galgo (22 €), Border Collie (26 €), Corgi (26 €), Pastor Belga Lakenois (25 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F1",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Baño (Pelo corto o sin corte)",
+        "Tamaño": "Grande (25-40 kg)",
+        "Precio": "22 € - 35 €",
+        "Razas incluidas (de tu listado)": "Pitbull (22 €), Dálmata / Foxhound / Podenco grande / Scott Collie / Shar Pei (25 €), Boxer / Braco / Bullmastiff / Bloodhound / Labrador (26 €), Golden / Pastores / Rottweiler / Setter (28 €), Dóberman / Dogos / Presa Canario (30 €), Gran Danés / Husky / Pastor Alemán (35 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F2",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Baño (Pelo corto o sin corte)",
+        "Tamaño": "Gigante (+40 kg)",
+        "Precio": "35 € - 50 €",
+        "Razas incluidas (de tu listado)": "Akita Inu (35 €), Alaskan Malamute / Chow Chow / Dogo del Tíbet / Mastines / Samoyedo / Terranova (45 €), San Bernardo (50 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F3",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Corte (Repaso y arreglo)",
+        "Tamaño": "Pequeño (-10 kg)",
+        "Precio": "24 € - 28 €",
+        "Razas incluidas (de tu listado)": "Yorkshire Toy (24 €), Shih Tzu (26 €), Fox Terrier / Jack Russell / Mestizo peq. (27 €), Bichones / Caniche Toy / Pomerania / Schnauzer Mini / Teckel largo / Westy / Yorkshire (28 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F4",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Corte (Repaso y arreglo)",
+        "Tamaño": "Mediano (10-25 kg)",
+        "Precio": "25 € - 35 €",
+        "Razas incluidas (de tu listado)": "Airedale Terrier / Bretón (25 €), Schnauzer Mediano / Shiba Inu (28 €), Caniche Mediano / Grifón / Mestizo mediano (30 €), Perro de Aguas (30 € - 35 €), Cocker (35 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F5",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Corte (Repaso y arreglo)",
+        "Tamaño": "Grande (+25 kg)",
+        "Precio": "30 € - 45 €",
+        "Razas incluidas (de tu listado)": "Pastor de Brie (33 €), Bobtail / Caniche Grande / Galgo Afgano / Schnauzer Gigante (35 €), Mestizo grande corte (30 € - 40 €), Kerry Blue Terrier (40 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F6",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Stripping",
+        "Tamaño": "Pequeño (-10 kg)",
+        "Precio": "33 € - 35 €",
+        "Razas incluidas (de tu listado)": "Schnauzer Mini (33 €), Teckel pelo duro (33 €), West Highland Terrier (33 €), Fox Terrier (35 €), Grifón de Bruselas (35 €), Jack Russell (35 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T1-F7",
+      "pagina": 4,
+      "seccion": "Igualas / Mantenimiento",
+      "celdas": {
+        "Modalidad de Iguala": "Mantenimiento Stripping",
+        "Tamaño": "Mediano / Grande",
+        "Precio": "33 € - 45 €",
+        "Razas incluidas (de tu listado)": "Schnauzer Mediano (33 €), Galgo Afgano (45 €), Schnauzer Gigante (45 €)."
+      }
+    },
+    {
+      "idFuente": "P4-T2-F1",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Corte de uñas",
+        "Detalle / Modalidad": "Perro / Animal exótico",
+        "Precio": "5 € / 10 €"
+      }
+    },
+    {
+      "idFuente": "P4-T2-F2",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Retoque de cara o higiénico",
+        "Detalle / Modalidad": "Arreglo puntual / Arreglo exótico",
+        "Precio": "5 € - 10 €"
+      }
+    },
+    {
+      "idFuente": "P4-T2-F3",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Plus por nudos",
+        "Detalle / Modalidad": "Zona localizada / Generalizado en todo el cuerpo",
+        "Precio": "+ 5 € / + 15 €"
+      }
+    },
+    {
+      "idFuente": "P4-T2-F4",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Plus exceso de muda",
+        "Detalle / Modalidad": "Deslanado intensivo extra",
+        "Precio": "+ 5 €"
+      }
+    },
+    {
+      "idFuente": "P4-T2-F5",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Garrapata / Espiga aislada",
+        "Detalle / Modalidad": "Extracción puntual",
+        "Precio": "+ 5 €"
+      }
+    },
+    {
+      "idFuente": "P4-T2-F6",
+      "pagina": 4,
+      "seccion": "Suplementos y Servicios Sueltos",
+      "celdas": {
+        "Servicio / Suplemento": "Infestación de garrapatas",
+        "Detalle / Modalidad": "Tratamiento y baño antiparasitario",
+        "Precio": "+ 10 €"
+      }
+    }
+  ]
+}

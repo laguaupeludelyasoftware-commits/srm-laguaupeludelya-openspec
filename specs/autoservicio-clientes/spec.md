@@ -96,11 +96,25 @@ La web SHALL ofrecer vistas independientes para consultar las citas y solicitar 
 - **WHEN** el cliente elige «Mis citas» en el avatar o confirma una nueva cita
 - **THEN** se abre el listado de sus citas sin pasar por el formulario de reserva.
 
-#### Scenario: Primera mascota durante la reserva
+### Requirement: Reserva guiada y resumen de la cita
 
-- **WHEN** un cliente habilitado para reservar abre «Solicitar cita» y aún no tiene mascotas
-- **THEN** se le explica que debe añadir su primera mascota y se muestra el formulario como paso 1 de 2.
-- **AND** al guardarla, la web pasa al paso 2 con esa mascota seleccionada y conserva el servicio elegido si es compatible.
+El cliente SHALL poder solicitar una cita en tres pasos: mascota existente, servicio y fecha y hora. La reserva SHALL mostrar un resumen progresivo y permitir volver a editar selecciones.
+
+#### Scenario: Selección de una mascota existente
+
+- **WHEN** el cliente abre «Solicitar cita»
+- **THEN** el primer paso muestra las mascotas de su cuenta. Si una cuenta antigua no tiene mascotas, la web dirige al perfil para completar los datos.
+
+#### Scenario: Servicio elegido desde la portada
+
+- **WHEN** el cliente llega con un servicio seleccionado y elige una mascota compatible
+- **THEN** ese servicio aparece preseleccionado en el segundo paso.
+
+#### Scenario: Resumen progresivo y cambios
+
+- **WHEN** el cliente avanza por los pasos
+- **THEN** el resumen muestra la mascota, el servicio, los extras, el precio o rango, la duración y la fecha y hora en cuanto están disponibles.
+- **AND** al volver a un paso se mantienen las elecciones. Cambiar mascota, servicio o extras invalida la hora seleccionada y recalcula la disponibilidad con los datos actuales.
 
 ### Requirement: Disponibilidad según la agenda
 

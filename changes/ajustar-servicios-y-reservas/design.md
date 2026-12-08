@@ -50,3 +50,5 @@ La revisión y edición de citas afectadas corresponde a una segunda fase. Las r
 ## Presupuesto en la reserva online
 
 La tarifa y los extras tienen su propio paso para darles espacio y mantener la paginación junto al catálogo de servicios. El paso distingue el precio y la duración de la tarifa aplicada del total con extras. Cada extra se puede marcar o quitar desde toda su fila y muestra su coste y el tiempo que añade. El total y la duración se actualizan con el presupuesto devuelto por la API para reflejar los importes únicos y las horquillas. Tras elegir una hora disponible, «Continuar» abre el quinto paso con el resumen, desde el que se puede confirmar o volver al calendario.
+
+Si el servicio admite su precio base y no hay una tarifa por mascota aplicable, la falta de raza y manto no impide reservar. El cliente puede elegir los extras habilitados. Cuando tampoco hay extras ni aviso de nudos, el formulario muestra el precio base y la duración directamente en el calendario.

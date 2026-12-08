@@ -48,8 +48,13 @@ El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes 
 - **AND** para mestizos y razas sin tarifa específica, se aplica la regla de peso y manto correspondiente
 
 #### Scenario: Datos desconocidos
-- **WHEN** el cliente desconoce tanto la raza como el manto
+- **WHEN** el cliente desconoce tanto la raza como el manto y el servicio o su servicio habitual exige una tarifa compatible
 - **THEN** se le indica que contacte con Nazaret antes de reservar
+
+#### Scenario: Servicio con precio base
+- **WHEN** la mascota no tiene una tarifa aplicable y el servicio admite el precio base
+- **THEN** la reserva usa el precio y la duración base y permite añadir los extras disponibles
+- **AND** si el cliente desconoce la raza y el manto, puede reservar con esas mismas condiciones
 
 #### Scenario: Tramos y corte de uñas
 - **WHEN** se aplican las tarifas iniciales

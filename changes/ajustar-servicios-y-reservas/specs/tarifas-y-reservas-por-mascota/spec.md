@@ -31,6 +31,14 @@ El sistema SHALL permitir a Nazaret buscar y eliminar tarifas publicadas o desac
 - **THEN** se aplica la tarifa publicada compatible según las reglas vigentes
 - **AND** si ninguna coincide, se usa el precio y la duración base cuando el servicio lo permite o se impide reservar si exige una tarifa compatible
 
+### Requirement: Búsqueda de servicios en el catálogo de gestión
+El sistema SHALL permitir a Nazaret buscar por nombre o descripción en todo el catálogo de servicios desde el panel.
+
+#### Scenario: Filtrar un catálogo paginado
+- **WHEN** Nazaret cambia el texto del buscador
+- **THEN** el panel vuelve a la primera página y muestra las coincidencias entre los servicios publicados y desactivados, sin distinguir mayúsculas ni tildes
+- **AND** el total y los controles de paginación se calculan sobre los resultados de la búsqueda
+
 ### Requirement: Presupuesto y tiempo según la mascota
 El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes de confirmar. Las tarifas, horquillas, tiempos y reglas SHALL ser editables por Nazaret. La configuración inicial SHALL seguir el cuestionario y las tarifas validadas del PDF.
 

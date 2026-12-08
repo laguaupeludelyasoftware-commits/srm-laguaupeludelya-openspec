@@ -61,6 +61,19 @@ El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes 
 - **THEN** se añade el incremento configurado de tiempo, inicialmente 30 minutos, y se informa del posible suplemento valorado en el local
 - **AND** el importe del suplemento queda a valoración de Nazaret y los tiempos iniciales usan el mínimo de las horquillas sin sumar margen entre citas
 
+### Requirement: Tarifa, extras y presupuesto en la reserva online
+El sistema SHALL presentar la tarifa aplicada, los extras opcionales y el total orientativo de forma diferenciada en el paso de servicio de la reserva online.
+
+#### Scenario: Seleccionar o quitar un extra
+- **WHEN** la persona que reserva consulta o cambia los extras
+- **THEN** cada extra muestra su precio, el tiempo que añade si corresponde y si está seleccionado
+- **AND** se indica que el presupuesto se está recalculando hasta que se reciben el importe o rango y la duración actualizados
+- **AND** la tarifa aplicada muestra sus condiciones por separado de los importes y tiempos añadidos
+
+#### Scenario: Avisar de nudos
+- **WHEN** el cliente activa el aviso de nudos
+- **THEN** se muestra el tiempo adicional y se indica que Nazaret valorará en el local si corresponde un suplemento
+
 ### Requirement: Horas de inicio y cierre de la reserva online
 El sistema SHALL ofrecer y aceptar inicios online a las horas en punto y a y media del reloj cuando la duración presupuestada quepa completa en un tramo libre del horario efectivo. El final puede coincidir con el cierre del tramo.
 

@@ -46,3 +46,7 @@ El catálogo ya publica servicios configurados por Nazaret y aplica una variante
 Las tarifas se eliminan del catálogo con confirmación en el panel. Las citas guardan sus condiciones al reservar, de modo que pueden conservarlas incluso tras un borrado o una nueva importación del catálogo. La migración 42 añade referencias históricas opcionales a la tarifa principal y a la tarifa habitual que determina la duración de una iguala. Estas referencias se conservan sin una clave foránea al catálogo. El borrado comparte el bloqueo que usan la edición de tarifas y la confirmación de reservas.
 
 La revisión y edición de citas afectadas corresponde a una segunda fase. Las reservas nuevas se podrán localizar por identificador. Para las anteriores, el servicio y el nombre guardado solo permiten sugerir coincidencias para revisión manual. La importación recrea las tarifas con identificadores nuevos, por lo que un mismo nombre no implica continuidad de la referencia.
+
+## Presupuesto en la reserva online
+
+La pantalla distingue el precio y la duración de la tarifa aplicada del total con extras. Cada extra se puede marcar o quitar desde toda su fila y muestra su coste y el tiempo que añade. El total y la duración se actualizan con el presupuesto devuelto por la API para reflejar los importes únicos y las horquillas.

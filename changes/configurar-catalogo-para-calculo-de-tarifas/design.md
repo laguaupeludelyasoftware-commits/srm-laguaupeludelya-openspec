@@ -1,0 +1,44 @@
+## Context
+
+El tarifario empaquetado contiene 274 reglas y 93 etiquetas de raza distintas en la revisión inicial. Conviven alias como Labrador y Labrador Retriever, variedades con precios distintos como Caniche Toy y Mediano, y nombres que necesitan revisión como Corgi, Setter y Podenco mediano. La carga de datos debe cubrir las etiquetas que se encuentren en el inventario actualizado en el momento de migrar.
+
+## Goals / Non-Goals
+
+- Compartir valores y referencias en los formularios del cliente, en gestión y en el cálculo de la API.
+- Entregar una carga inicial amplia y trazable para perros y gatos y conservar la capacidad de mantenerla desde el panel.
+- Preservar el cálculo vigente durante la transición y aprobar individualmente los cambios de importe, horquilla, duración o disponibilidad que se detecten.
+- Mantener el alcance de extras por servicio y canal. Los filtros de extras por raza se podrán definir como un cambio posterior sobre las referencias compartidas.
+
+## Decisions
+
+### Catálogo y selectores
+
+- Especie, raza, variedad y manto usan identificadores propios y estables en la base de datos. Cada entrada puede tener etiqueta en español, alias, relaciones con la especie o raza padre, estado y procedencia. Los códigos de registros externos se guardan como referencias.
+- La ficha selecciona el valor mediante el catálogo vigente. La raza siempre admite Mestizo / cruce, No lo sé y Otra raza. Otra raza permite una nota para revisión. La nota queda fuera del cálculo. El editor de reglas ofrece Cualquier raza o selección múltiple, incluidas las opciones especiales.
+- Los selectores largos buscan por nombres y alias sin distinguir tildes ni mayúsculas. Mestizo / cruce va primero. Las razas van en orden alfabético español. No lo sé y Otra raza siguen disponibles si la búsqueda queda vacía. La variedad se ofrece cuando procede. Se verifica el uso con teclado, lectores de pantalla y dispositivos táctiles.
+- El peso se selecciona mediante un buscador de valores numéricos permitidos, generado a partir de unidades, límites y precisión configurados. Al escribir, el cliente filtra y confirma un valor válido. Se guarda el peso exacto en kg como decimal y se conservan los pesos existentes. Nazaret elige los extremos de los tramos entre los valores configurados. Se mantiene la semántica de límite inferior incluido y superior excluido. No se asigna un peso por raza ni se redondea una ficha existente para adaptarla al catálogo.
+- Los extras, la declaración de nudos y las modalidades de reserva usan las opciones habilitadas. Nazaret configura importes, horquillas, minutos, prioridades, plazos y autorizaciones con los controles y validaciones propios de cada valor. La elegibilidad de igualas y las autorizaciones individuales se resuelven desde los datos de la reserva.
+
+### Reglas, simulación y retiro
+
+- Una regla puede limitar especie, raza o sus categorías especiales, variedad, manto y peso. Se conservan las prioridades vigentes dentro del mismo nivel de especificidad. Una regla específica de raza o variedad tiene preferencia sobre las generales. Los solapamientos, los huecos de cobertura y los cambios respecto al presupuesto vigente se explican con ejemplos reproducibles.
+- La simulación y las reservas manuales y online usan el mismo motor con sus respectivos canales. La simulación muestra regla aplicada, precio o rango, duración, extras, tiempo por nudos y motivo si falta cobertura. Se conserva el precio base si está habilitado para el servicio.
+- Una referencia en uso se puede retirar para las nuevas selecciones y permanece en las fichas y reglas vinculadas hasta una reasignación explícita. El panel muestra sus usos antes de confirmar. Se puede eliminar una entrada sin referencias. Retirar o renombrar no recalcula citas.
+
+### Investigación y carga inicial
+
+- **Perros.** Inventariar la nomenclatura FCI definitiva y provisional y contrastar las razas españolas y sus nombres regionales con RSCE y BOE. Revisar las diferencias con AKC y UKC, Royal Kennel Club, Canadian Kennel Club y Dogs Australia para cubrir aportaciones regionales. [FCI](https://fci.be/es/Nomenclature/Default.aspx) · [RSCE](https://www.rsce.es/razas-espanolas/) · [BOE](https://boe.es/buscar/act.php?id=BOE-A-2001-11347#an) · [AKC](https://www.akc.org/dog-breeds/) · [UKC](https://www.ukcdogs.com/breed-standards) · [Royal Kennel Club](https://www.royalkennelclub.com/search/breeds-a-to-z) · [Canadian Kennel Club](https://ckc.ca/en/home/dog-breeds/) · [Dogs Australia](https://dogsaustralia.org.au/Breed/Index/)
+- **Gatos.** Cruzar los listados y estándares reconocidos y provisionales que publiquen FIFe, TICA y CFA. Documentar las diferencias en cómo clasifican las razas, las variedades y la longitud del pelo. [FIFe](https://fifeweb.org/cats/breeds/) · [Estándares TICA](https://tica.org/breed-standards/) · [CFA](https://cfa.org/Breeds/)
+- **Variedad y manto.** Usar estándares oficiales como evidencia de las variedades y características descritas. Cruzarlos con los grupos de manto que utiliza la peluquería y con sus reglas reales. Documentar las equivalencias o discrepancias y revisar con Nazaret los tipos que cambien una decisión de precio o duración. [Variedades FCI](https://fci.be/es/nomenclature/varietes.aspx) · [Ficha FCI del Caniche](https://www.fci.be/es/nomenclature/CANICHE-172.html)
+- **Peso y valores operativos.** Inventariar el tarifario facilitado, la configuración publicada y sus casos límite por servicio y especie. Las referencias externas sirven para justificar la nomenclatura y los atributos observables. Los tramos, precios, tiempos y condiciones comerciales proceden del negocio y de los documentos aprobados. [Matriz de tarifas del proyecto](../ajustar-servicios-y-reservas/matriz-tarifas.md)
+- Entregar fuentes, fechas de consulta, versión si existe, identificadores externos y decisiones de equivalencia. Por fuente y especie, declarar cuántas entradas se revisaron, incorporaron, unificaron, excluyeron o quedaron pendientes y por qué. Conciliar cada etiqueta y regla del tarifario local y registrar las diferencias entre estándares sin trasladarlas automáticamente al cálculo.
+
+### Migración y verificación
+
+Primero se genera un informe reproducible del estado actual. Se vinculan automáticamente las coincidencias inequívocas y se preserva el valor de origen para los registros dudosos. La comparación de presupuestos incluye ambos canales, mascotas con datos incompletos, tramos en sus límites, tarifario vigente, nudos, extras, igualas y servicios con o sin precio base. Los cambios intencionales quedan identificados y aprobados. El cambio de lectura al nuevo catálogo se puede revertir durante la transición y la importación versionada es repetible sin reemplazar los identificadores ni las ediciones de Nazaret.
+
+## Risks / Trade-offs
+
+- Un registro puede clasificar por separado lo que otro trata como variedad. La equivalencia de un nombre no basta para decidir qué precio aplicar.
+- Un catálogo exhaustivo de nombres sigue necesitando cobertura del tarifario. Ambas coberturas se miden por separado.
+- Los tipos de manto relevantes para peluquería pueden combinar longitud y textura. Se valida el significado de cada opción y su relación con las reglas actuales antes de publicar nuevos grupos.

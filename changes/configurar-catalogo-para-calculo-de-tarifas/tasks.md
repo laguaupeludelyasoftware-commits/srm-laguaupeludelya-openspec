@@ -2,6 +2,7 @@
 
 - [ ] 1.1 Elaborar un inventario por fuente oficial de razas caninas y felinas, variedades, nombres locales y alias. Revisar los registros indicados en el diseño y registrar fecha, versión, identificador y estado de cada entrada.
 - [ ] 1.2 Conciliar las fuentes por especie. Documentar las diferencias entre estándares y separar las variedades útiles para el tarifario de los sinónimos. Revisar las etiquetas ambiguas del tarifario real y conservar un registro de decisiones.
+  - Conciliadas las aportaciones españolas de RSCE y BOE y una primera relación de alias de búsqueda. El cruce textual del tarifario llega a 60 de 93 etiquetas. [Inventario](inventario-razas.md)
 - [ ] 1.3 Investigar y documentar los mantos por especie, límites y precisión del peso, tramos, extras, nudos, igualas y autorizaciones. Contrastar los datos morfológicos con estándares pertinentes y las condiciones operativas con el tarifario vigente de Nazaret.
 - [ ] 1.4 Entregar el conjunto versionado de datos reales y el informe de cobertura e incidencias. Comprobar la procedencia de las entradas, la ausencia de referencias rotas y el tratamiento de todas las etiquetas del tarifario local.
 

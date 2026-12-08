@@ -62,7 +62,7 @@ El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes 
 - **AND** el importe del suplemento queda a valoración de Nazaret y los tiempos iniciales usan el mínimo de las horquillas sin sumar margen entre citas
 
 ### Requirement: Tarifa, extras y presupuesto en la reserva online
-El sistema SHALL presentar la tarifa aplicada, los extras opcionales y el total orientativo de forma diferenciada en el paso de servicio de la reserva online.
+El sistema SHALL presentar la tarifa aplicada, los extras opcionales y el total orientativo en un paso propio entre el catálogo de servicios y la selección de fecha y hora.
 
 #### Scenario: Seleccionar o quitar un extra
 - **WHEN** la persona que reserva consulta o cambia los extras

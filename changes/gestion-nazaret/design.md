@@ -33,6 +33,7 @@ Revisión del 18 de noviembre de 2026. Los recorridos verificados, las referenci
 
 - Las dos tarjetas de Mi agenda comparten las fechas de inicio y fin del calendario. El recuento y las horas usan las citas confirmadas para expresar la carga prevista de todo el periodo consultado. Durante la carga o un error se muestra un guion para evitar presentar un cero como resultado.
 - Los servicios, extras y ajustes por mascota se editan en una vista de trabajo de Servicios y tarifas con una salida visible al catálogo. Al sustituir las tarjetas temporalmente, el formulario gana espacio en móvil y tablet y se evita superponer un diálogo sobre la lista.
+- El catálogo de extras usa el mismo buscador visual que servicios y tarifas. El filtro por nombre se aplica sobre el catálogo ya cargado y se conserva al volver de la edición.
 - Horarios y reservas muestra el resumen semanal, las próximas excepciones y las reglas de reserva. Cada día indica sus tramos o cierre. La edición abre solo el día, la excepción o las reglas seleccionadas.
 - El aviso de datos de demostración se limita a las rutas que los usan. Así el panel operativo identifica correctamente los datos sobre los que está trabajando Nazaret.
 - Se reutilizan los contratos actuales de agenda, catálogo y configuración. La suite del navegador comprueba las vistas y el guardado con respuestas controladas de la API.

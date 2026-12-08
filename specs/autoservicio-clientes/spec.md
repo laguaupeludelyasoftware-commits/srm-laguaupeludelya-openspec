@@ -98,7 +98,7 @@ La web SHALL ofrecer vistas independientes para consultar las citas y solicitar 
 
 ### Requirement: Reserva guiada y resumen de la cita
 
-El cliente SHALL poder solicitar una cita en tres pasos: mascota existente, servicio y fecha y hora. La reserva SHALL mostrar un resumen progresivo y permitir volver a editar selecciones.
+El cliente SHALL poder solicitar una cita en cinco pasos. Primero elige una mascota existente, luego el servicio, después revisa la tarifa y los extras, elige fecha y hora y finalmente revisa el resumen. La reserva SHALL permitir volver a editar selecciones.
 
 #### Scenario: Selección de una mascota existente
 
@@ -110,10 +110,11 @@ El cliente SHALL poder solicitar una cita en tres pasos: mascota existente, serv
 - **WHEN** el cliente llega con un servicio seleccionado y elige una mascota compatible
 - **THEN** ese servicio aparece preseleccionado en el segundo paso.
 
-#### Scenario: Resumen progresivo y cambios
+#### Scenario: Resumen antes de confirmar y cambios
 
-- **WHEN** el cliente avanza por los pasos
-- **THEN** el resumen muestra la mascota, el servicio, los extras, el precio o rango, la duración y la fecha y hora en cuanto están disponibles.
+- **WHEN** el cliente elige una hora disponible y pulsa «Continuar»
+- **THEN** el resumen muestra la mascota, el servicio, la tarifa aplicada si existe, los extras, el precio o rango, la duración y la fecha y hora antes de confirmar.
+- **AND** desde el resumen puede confirmar la cita o pulsar «Atrás» para volver a la fecha y hora con la selección conservada.
 - **AND** al volver a un paso se mantienen las elecciones. Cambiar mascota, servicio o extras invalida la hora seleccionada y recalcula la disponibilidad con los datos actuales.
 
 #### Scenario: Catálogo de servicios paginado

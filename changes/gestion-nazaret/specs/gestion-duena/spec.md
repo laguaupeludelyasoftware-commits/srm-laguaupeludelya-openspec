@@ -88,6 +88,10 @@ El panel SHALL permitir a Nazaret gestionar todos los elementos que el cliente p
 - **THEN** encuentra «Nuevo extra» encima del listado y una etiqueta «Publicado» o «Sin publicar» junto a «Editar» en cada extra.
 - **AND** la creación de extras se inicia desde «Gestionar extras».
 
+#### Scenario: Buscar extras en el catálogo
+- **WHEN** Nazaret escribe en «Buscar extras»
+- **THEN** el listado se filtra por nombre, sin distinguir mayúsculas ni tildes, e incluye los extras publicados y sin publicar que coincidan.
+
 #### Scenario: Asignación de extras a un servicio
 - **WHEN** Nazaret crea o edita un servicio
 - **THEN** puede añadir extras uno a uno desde un desplegable que excluye los ya asignados e identifica los que están sin publicar.

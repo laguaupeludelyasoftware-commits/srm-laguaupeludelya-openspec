@@ -13,6 +13,24 @@ El sistema SHALL permitir a Nazaret editar la publicación, el contenido, las ta
 - **THEN** cada servicio tiene publicación, tarifas, reglas por mascota y duraciones propias
 - **AND** un ajuste en uno de los servicios afecta únicamente a ese servicio
 
+### Requirement: Búsqueda y eliminación de tarifas por mascota
+El sistema SHALL permitir a Nazaret buscar y eliminar tarifas publicadas o desactivadas desde las tarifas por mascota del servicio.
+
+#### Scenario: Buscar en el listado del servicio
+- **WHEN** Nazaret escribe en el buscador
+- **THEN** el listado se filtra por nombre, especie, raza, manto, tramo de peso o estado, sin distinguir mayúsculas ni tildes
+- **AND** cada resultado muestra sus condiciones, precio o rango, duración aplicable, prioridad y estado
+
+#### Scenario: Confirmar el borrado
+- **WHEN** Nazaret elige eliminar una tarifa
+- **THEN** el panel solicita confirmación y explica el efecto sobre las nuevas reservas y las citas guardadas
+- **AND** al confirmar se elimina exclusivamente la tarifa seleccionada del servicio correspondiente
+
+#### Scenario: Presupuestar después de borrar una tarifa
+- **WHEN** se solicita un nuevo presupuesto para una mascota que antes coincidía con la tarifa eliminada
+- **THEN** se aplica la tarifa publicada compatible según las reglas vigentes
+- **AND** si ninguna coincide, se usa el precio y la duración base cuando el servicio lo permite o se impide reservar si exige una tarifa compatible
+
 ### Requirement: Presupuesto y tiempo según la mascota
 El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes de confirmar. Las tarifas, horquillas, tiempos y reglas SHALL ser editables por Nazaret. La configuración inicial SHALL seguir el cuestionario y las tarifas validadas del PDF.
 
@@ -77,3 +95,13 @@ El sistema SHALL calcular las nuevas reservas con la configuración vigente y gu
 #### Scenario: Cambio de tarifa
 - **WHEN** Nazaret cambia el precio mientras hay citas confirmadas
 - **THEN** las nuevas reservas usan la tarifa vigente y las citas confirmadas conservan su importe salvo ajuste explícito
+
+#### Scenario: Eliminar una tarifa aplicada a una cita
+- **WHEN** Nazaret elimina una tarifa ya aplicada a una cita, incluida una pendiente de aprobación
+- **THEN** la cita conserva su estado, horario, duración, nombre de tarifa e importe o rango guardado
+- **AND** el borrado no cancela citas ni genera avisos por correo
+
+#### Scenario: Conservar la referencia histórica en las nuevas reservas
+- **WHEN** se guarda una nueva reserva con una tarifa por mascota
+- **THEN** se guarda el identificador de la tarifa aplicada y, en una iguala, el de la tarifa habitual si determina su duración
+- **AND** los identificadores se conservan tras borrar la tarifa y quedan vacíos en las citas anteriores a esta funcionalidad

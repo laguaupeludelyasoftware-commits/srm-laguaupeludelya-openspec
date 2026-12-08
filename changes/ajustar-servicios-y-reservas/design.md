@@ -40,3 +40,9 @@ El catálogo ya publica servicios configurados por Nazaret y aplica una variante
 - Los inicios se ofrecen a las horas en punto y a y media del reloj, a partir de la apertura efectiva de cada tramo.
 - Cada cita usa la duración real del presupuesto. Puede dejar tiempo libre antes o después, y puede terminar justo al cierre. Si la tarde abre a las 17:00 y está libre, se puede ofrecer un baño y corte a las 18:00. Si el tramo cierra a las 14:00, un baño y corte de 90 minutos puede empezar a las 12:30.
 - La API comprueba el tramo y la ocupación tanto al listar como al guardar. El intervalo configurable y los límites de última cita se aplican a las operaciones desde el panel de gestión.
+
+## Borrado de tarifas y citas guardadas
+
+Las tarifas se eliminan del catálogo con confirmación en el panel. Las citas guardan sus condiciones al reservar, de modo que pueden conservarlas incluso tras un borrado o una nueva importación del catálogo. La migración 42 añade referencias históricas opcionales a la tarifa principal y a la tarifa habitual que determina la duración de una iguala. Estas referencias se conservan sin una clave foránea al catálogo. El borrado comparte el bloqueo que usan la edición de tarifas y la confirmación de reservas.
+
+La revisión y edición de citas afectadas corresponde a una segunda fase. Las reservas nuevas se podrán localizar por identificador. Para las anteriores, el servicio y el nombre guardado solo permiten sugerir coincidencias para revisión manual. La importación recrea las tarifas con identificadores nuevos, por lo que un mismo nombre no implica continuidad de la referencia.

@@ -22,8 +22,23 @@ Se guardaron 26 alias documentados junto con la URL de referencia y la fecha de 
 
 El cruce textual del tarifario local pasa de 40 a 60 coincidencias únicas sobre 93 etiquetas. El criterio compara nombre y alias completos, tras normalizar tildes, espacios y mayúsculas. Todavía quedan 33 etiquetas pendientes. Una coincidencia de catálogo identifica un candidato y requiere comprobar el resultado del presupuesto antes de migrar una regla.
 
+## Primer inventario de variedades
+
+Se cargaron 21 variedades operativas con identificadores propios y referencia a la raza, al estándar y a la fecha de consulta. La gestión permite buscar la raza por el nombre de una variedad activa y editar, retirar o recuperar la variedad conservando su identificador.
+
+| Raza | Variedades cargadas | Fuente |
+|---|---|---|
+| Caniche | Grande, Mediano, Enano y Toy | [FCI 172](https://www.fci.be/es/nomenclature/CANICHE-172.html) |
+| Pastor Belga | Groenendael, Laekenois, Malinois y Tervueren | [FCI 15](https://www.fci.be/es/nomenclature/varietes.aspx) |
+| Spitz Alemán | Tipo lobo, Grande, Mediano, Pequeño y Enano / Pomerania | [FCI 97](https://www.fci.be/es/nomenclature/SPITZ-ALEMAN-97.html) |
+| Teckel | Estándar, Miniatura y Kaninchen. Las diferencias de pelo se revisarán en manto. | [FCI 148](https://www.fci.be/es/nomenclature/TECKEL-148.html) |
+| Perro de Pastor Vasco | Iletsua y Gorbeiakoa | [RSCE Iletsua](https://www.rsce.es/razas-espanolas-pastor-vasco/) · [RSCE Gorbeiakoa](https://www.rsce.es/razas-espanolas-pastor-vasco-gorbeiakoa/) |
+| Podenco Andaluz | Talla grande, mediana y chica. Sus tipos de pelo se revisarán en manto. | [RSCE](https://www.rsce.es/razas-espanolas-podenco-andaluz/) |
+
+Nueve etiquetas del tarifario que seguían pendientes ya tienen una variedad candidata inequívoca en el catálogo, incluidas las dos grafías de Laekenois. El cruce nominal queda en 69 de 93 al contar esas variedades. Podenco pequeño, mediano y grande siguen pendientes de revisar porque la talla sola no identifica la raza. Los precios, rangos y tiempos siguen calculándose con las reglas vigentes.
+
 ## Conciliación pendiente
 
 - Comparar las aportaciones de AKC, UKC, Royal Kennel Club, Canadian Kennel Club y Dogs Australia. Para gatos, reconciliar las entradas de FIFe con los estándares de TICA y CFA. [TICA](https://tica.org/breed-standards/) · [CFA](https://cfa.org/Breeds/)
-- Resolver las equivalencias pendientes del tarifario local antes de usar los identificadores en el cálculo. Corgi, Galgo, Setter, Foxhound, Podenco mediano y American Stanford quedan para revisión. Caniche Toy y Mediano requieren conservar las diferencias de tarifa que existan por servicio. Pitbull queda pendiente por la distinción entre American Pit Bull Terrier y American Staffordshire Terrier. [Estándar UKC](https://www.ukcdogs.com/breed-standards/american-pit-bull-terrier) · [Historia de la raza en AKC](https://www.akc.org/expert-advice/dog-breeds/american-staffordshire-terrier-history-amstaff/)
+- Resolver las equivalencias pendientes del tarifario local antes de usar los identificadores en el cálculo. Corgi, Galgo, Setter, Foxhound, Podenco mediano y American Stanford quedan para revisión. La migración de las variedades ya identificadas, como Caniche Toy y Mediano, debe conservar las diferencias de tarifa por servicio. Pitbull queda pendiente por la distinción entre American Pit Bull Terrier y American Staffordshire Terrier. [Estándar UKC](https://www.ukcdogs.com/breed-standards/american-pit-bull-terrier) · [Historia de la raza en AKC](https://www.akc.org/expert-advice/dog-breeds/american-staffordshire-terrier-history-amstaff/)
 - Conciliar las variedades de talla y manto, así como los nombres familiares en español. La carga actual permite revisar el catálogo en gestión. La selección en fichas y la aplicación de reglas siguen pendientes.

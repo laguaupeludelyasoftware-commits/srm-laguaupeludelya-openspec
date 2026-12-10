@@ -35,6 +35,7 @@ El tarifario empaquetado contiene 274 reglas y 93 etiquetas de raza distintas en
 
 ### Siguiente secuencia de implementación
 
+- La primera carga prioriza una cobertura amplia de razas, variedades y nombres documentados. Nazaret podrá corregir y ampliar el catálogo y ajustar sus reglas desde gestión después de la carga. Las dudas comerciales particulares pueden quedar registradas para ese ajuste posterior, conservando el valor original y la regla vigente en las fichas y tarifas que todavía requieran una decisión.
 - La primera carga de razas y la gestión de razas y variedades están implementadas y versionadas. La tabla de variedades cargadas y el cruce nominal del tarifario están en `inventario-razas.md`; estos avances no equivalen a cobertura validada para migrar reglas.
 - El siguiente bloque completa la comparación de registros oficiales caninos (AKC, UKC, Royal Kennel Club, Canadian Kennel Club y Dogs Australia) y felinos (TICA y CFA frente a FIFe). Se conservan por separado el nombre publicado, el estado de reconocimiento y la equivalencia del catálogo. Un registro regional o provisional no crea por sí solo una raza duplicada ni decide una tarifa.
 - Después se resuelven, con evidencia y el tarifario local, las etiquetas pendientes y las variedades de talla o pelo. Toda equivalencia que pueda alterar importe, duración o disponibilidad permanece sin migrar hasta que Nazaret la revise.

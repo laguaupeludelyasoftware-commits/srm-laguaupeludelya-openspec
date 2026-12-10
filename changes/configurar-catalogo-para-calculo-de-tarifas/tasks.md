@@ -5,6 +5,7 @@
   - [x] Añadir las razas españolas documentadas por RSCE y BOE y alias españoles con referencia.
   - [ ] Contrastar las razas caninas frente a AKC, UKC, Royal Kennel Club, Canadian Kennel Club y Dogs Australia; reconciliar discrepancias sin crear duplicados por diferencias de reconocimiento.
   - [ ] Contrastar razas felinas y estados de reconocimiento de FIFe frente a TICA y CFA; documentar equivalencias y diferencias.
+  - V47 y V48 amplían el catálogo con 12 razas caninas y 14 felinas documentadas. Queda completar la conciliación por registro. [Inventario](inventario-razas.md)
 - [ ] 1.2 Conciliar las fuentes por especie. Documentar las diferencias entre estándares y separar las variedades útiles para el tarifario de los sinónimos. Revisar las etiquetas ambiguas del tarifario real y conservar un registro de decisiones.
   - Conciliadas las aportaciones españolas de RSCE y BOE y una primera relación de alias de búsqueda. El cruce textual del tarifario llega a 60 de 93 etiquetas. [Inventario](inventario-razas.md)
   - Cargadas 21 variedades de seis razas con referencias FCI y RSCE. Nueve etiquetas adicionales tienen variedad candidata. [Inventario](inventario-razas.md)

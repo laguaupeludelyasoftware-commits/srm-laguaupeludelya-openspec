@@ -43,6 +43,44 @@ Nueve etiquetas del tarifario que seguían pendientes ya tienen una variedad can
 - Resolver las equivalencias pendientes del tarifario local antes de usar los identificadores en el cálculo. Corgi, Galgo, Setter, Foxhound, Podenco mediano y American Stanford quedan para revisión. La migración de las variedades ya identificadas, como Caniche Toy y Mediano, debe conservar las diferencias de tarifa por servicio. Pitbull queda pendiente por la distinción entre American Pit Bull Terrier y American Staffordshire Terrier. [Estándar UKC](https://www.ukcdogs.com/breed-standards/american-pit-bull-terrier) · [Historia de la raza en AKC](https://www.akc.org/expert-advice/dog-breeds/american-staffordshire-terrier-history-amstaff/)
 - Conciliar las variedades de talla y manto, así como los nombres familiares en español. La carga actual permite revisar el catálogo en gestión. La selección en fichas y la aplicación de reglas siguen pendientes.
 
+### Primer cruce con AKC
+
+Consulta del 10 de diciembre de 2026. El [listado oficial de AKC por grupos](https://www.akc.org/akc-breeds-by-group/), revisado el 10 de marzo de 2026, contiene 205 razas reconocidas. [El cruce por entrada](cruce-akc.csv) reúne los 205 nombres únicos. Poodle y Manchester Terrier aparecen en dos grupos y cuentan una vez cada uno.
+
+| Resultado del cruce con la carga FCI | Entradas |
+|---|---:|
+| Equivalencia identificada por estándar | 10 |
+| Candidato por coincidencia nominal normalizada | 103 |
+| Revisión de alcance por variedades o agrupaciones | 17 |
+| Incorporada en V47 | 2 |
+| Incorporada en V48 | 10 |
+| Pendiente de conciliación | 63 |
+
+El cruce nominal compara nombres publicados y nombres de catálogo sin tildes, espacios, puntuación ni diferencias de mayúsculas. Las entradas pendientes pueden estar ya cargadas con otro nombre. Por ejemplo, AKC publica las cuatro variedades del Pastor Belga como entradas distintas y el catálogo FCI las vincula al estándar 15. Las dos razas AKC de Welsh Corgi apuntan a estándares distintos (38 y 39), por lo que la etiqueta «Corgi» del tarifario continúa pendiente de revisión.
+
+| Nombre publicado por AKC | Reconocimiento pleno | Resultado frente al catálogo inicial |
+|---|---:|---|
+| [Danish-Swedish Farmdog](https://www.akc.org/dog-breeds/danish-swedish-farmdog/) | 2025 | Equivalente a Perro de Granja Danés y Sueco (`breed-000342`, FCI 356). |
+| [Basset Fauve de Bretagne](https://www.akc.org/dog-breeds/basset-fauve-de-bretagne/) | 2026 | Equivalente a Basset Leonado de Bretaña (`breed-000031`, FCI 36). |
+| [Russian Tsvetnaya Bolonka](https://www.akc.org/dog-breeds/russian-tsvetnaya-bolonka/) | 2026 | Incorporada en V47 (`breed-akc-bolonka`). |
+| [Teddy Roosevelt Terrier](https://www.akc.org/dog-breeds/teddy-roosevelt-terrier/) | 2026 | Incorporada en V47 (`breed-ukc-teddy-roosevelt`). |
+
+Las dos equivalencias conservan el identificador existente. El reconocimiento por AKC se registra como dato de procedencia y no valida ninguna equivalencia de tarifa.
+
+### Primera ampliación con AKC, UKC, TICA y CFA
+
+La migración `V47` incorpora ocho entradas documentadas. En perros, AKC reconoce plenamente al Russian Tsvetnaya Bolonka y al Teddy Roosevelt Terrier. UKC publica un estándar de conformación para el Teddy Roosevelt Terrier y lista al Bolonka en su servicio de genealogías, sin estándar de conformación. Cada raza se carga una sola vez. [AKC](https://www.akc.org/expert-advice/dog-breeds/newly-recognized-breeds-2026/) · [UKC Teddy Roosevelt Terrier](https://www.ukcdogs.com/conformation-breed-standards/teddy-roosevelt-terrier) · [UKC Bolonka](https://www.ukcdogs.com/russian-tsvetnaya-bolonka)
+
+En gatos, se incorporan Bobtail americano, Americano de pelo corto, Americano de pelo duro, Chausie, Havana y Toyger. Los cuatro primeros cruces con CFA corresponden a Bobtail americano, Americano de pelo corto, Americano de pelo duro y Havana, que CFA publica como Havana Brown. Bombay, Lykoi y Singapura ya tienen ficha FIFe y conservan sus identificadores. [Estándares TICA](https://tica.org/breed-standards/) · [Razas reconocidas CFA](https://cfa.org/breeds/)
+
+La ampliación conserva las fichas que ya existen y los nombres que Nazaret haya dado de alta con la misma forma normalizada. Las variantes de pelo del Bobtail americano quedan para el inventario de variedades. Este avance cubre una parte de la tarea 1.1.
+
+### Segunda ampliación con AKC y TICA
+
+La migración `V48` suma diez razas caninas reconocidas por AKC. En el caso del American English Coonhound, se registra además el nombre English Coonhound que publica UKC. Los coonhounds de esta tanda se cargan como razas distintas. [AKC por grupos](https://www.akc.org/akc-breeds-by-group/) · [Estándares UKC](https://www.ukcdogs.com/conformation-breed-standards)
+
+En gatos, `V48` suma Australian Mist, Donskoy, Highlander, Minuet, Nebelung, Pixiebob, Savannah y Tonkinés. Las variantes de pelo y talla que TICA enumera bajo un mismo grupo se mantienen agrupadas bajo la raza en esta carga. [Estándares TICA](https://tica.org/breed-standards/) · [Reglas TICA, revisión del 30 de noviembre de 2026](https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf)
+
 ## Criterio para la siguiente carga
 
 - La siguiente versión del inventario documentará el resultado de cada fuente, no solo el número de filas insertadas: reconocida, provisional/preliminar, doméstica, equivalente a una entrada existente, excluida con motivo o pendiente de análisis.

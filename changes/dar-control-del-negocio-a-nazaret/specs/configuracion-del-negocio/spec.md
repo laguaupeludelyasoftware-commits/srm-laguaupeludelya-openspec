@@ -46,6 +46,15 @@ Nazaret SHALL poder elegir el orden y los destacados del catálogo público, el 
 - **THEN** la portada muestra los servicios publicados en el orden configurado y los destacados seleccionados
 - **AND** los enlaces de llamada, WhatsApp y mapa corresponden a sus valores respectivos
 
+#### Scenario: Publicar o cambiar Instagram
+- **WHEN** Nazaret guarda un usuario de Instagram válido con o sin @ en Contacto de la web
+- **THEN** la landing muestra Ver Instagram junto a llamada y WhatsApp en la esquina flotante y junto al horario
+- **AND** el botón abre el perfil en otra pestaña
+
+#### Scenario: Ocultar Instagram
+- **WHEN** el usuario de Instagram está vacío
+- **THEN** la landing omite el botón y conserva los demás canales
+
 #### Scenario: Elección de destacados
 - **WHEN** Nazaret marca servicios publicados como destacados
 - **THEN** la portada abre con los servicios elegidos en el orden configurado

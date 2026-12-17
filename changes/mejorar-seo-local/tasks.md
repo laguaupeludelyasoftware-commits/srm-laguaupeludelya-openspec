@@ -24,3 +24,6 @@
 - [ ] 3.3 Repetir la medición móvil y volver a consultar la cobertura e impresiones locales cuando haya datos suficientes.
 
 La implementación local de esta sesión quedó en API `98ddf84` y web `cfeefae`. Los ajustes de publicación y las comprobaciones en el dominio público siguen pendientes.
+
+
+[Seguimiento transversal y pendientes del 16/12/2026](../unificar-reservas-y-gestion-de-clientes/avance-implementacion.md)

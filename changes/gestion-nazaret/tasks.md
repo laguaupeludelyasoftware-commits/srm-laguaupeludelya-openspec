@@ -67,3 +67,6 @@
 | Capacidad de reserva | El máximo es de una cita futura activa antes de la validación presencial y cinco después. La sexta se rechaza. Cancelar una cita libera una plaza. | API `5ea2fb0`, web `8fd4619` |
 
 La última revisión pasó 33 pruebas de backend, 18 de navegador en móvil y escritorio y la compilación web. Se confirmó manualmente la llegada del correo de registro y el primer acceso de una cuenta creada en el panel. Queda por comprobar en Railway la versión con la pantalla de espera y el nuevo límite.
+
+
+[Seguimiento transversal y pendientes del 16/12/2026](../unificar-reservas-y-gestion-de-clientes/avance-implementacion.md)

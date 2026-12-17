@@ -25,3 +25,6 @@
 
 - [x] 5.1 Aplicar inicios en punto y a y media y permitir que la cita termine justo al cierre. Verificar los casos acordados y la validación al guardar.
   - La API verificó los huecos de las 18:00 y las 12:30 para citas de 90 minutos, el rechazo fuera de la cuadrícula y el rechazo al superar el cierre por un minuto. El intervalo y la última hora configurables se aplican desde gestión. Commits de API `7435da9` y web `cd116e7`.
+
+
+[Seguimiento transversal y pendientes del 16/12/2026](../unificar-reservas-y-gestion-de-clientes/avance-implementacion.md)

@@ -30,3 +30,6 @@
 - [x] 5.3 Rediseñar las tarjetas y el formulario de extras y agrupar el formulario de servicios con vista previa en directo. Web `30ed1f9`, `414df0d`.
 - [x] 5.4 Renombrar Portada a Contenido web y mostrar el selector antes de cargar una vista previa. Editar el titular, el texto y la imagen compartida de acceso y registro, incluida la variante que viene de Reservar cita. API `aa65903` y web `85633ba`.
 - [x] 5.5 Añadir Perfil del cliente al selector. Editar y publicar su imagen de forma independiente de la de acceso y registro. API `457e852` y web `94e15b2`.
+
+
+[Seguimiento transversal y pendientes del 16/12/2026](../unificar-reservas-y-gestion-de-clientes/avance-implementacion.md)

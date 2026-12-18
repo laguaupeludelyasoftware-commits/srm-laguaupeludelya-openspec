@@ -34,7 +34,7 @@ El nombre del manto actúa como clave dentro de la especie. Cambiarlo retira la 
 
 ## 3. Tarifas y cálculo
 
-- [x] 3.1 Implementar selección múltiple, condiciones generales, dependencias, prioridades y tramos en el editor de tarifas.
+- [x] 3.1 Implementar selección múltiple de razas, variedades y mantos en una sola tarifa, condiciones generales, dependencias, prioridades y tramos en el editor de tarifas.
 - [ ] 3.2 Adaptar el motor común de presupuesto, disponibilidad y confirmación y verificar extras, nudos, igualas y autorizaciones en ambos canales.
 - [x] 3.3 Incorporar el simulador y mostrar solapamientos, combinaciones sin cobertura y diferencias de precio, horquilla, tiempo o disponibilidad antes de publicar.
 

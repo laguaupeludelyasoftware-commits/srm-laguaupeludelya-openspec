@@ -12,7 +12,7 @@
 
 Cada fila en la migración guarda la URL, el código, el estado y la fecha de consulta. Los enlaces por grupo de la FCI se extrajeron de la nomenclatura oficial. Para FIFe se recorrieron las cuatro categorías, las entradas preliminares de raza y los gatos domésticos. Los nombres traducidos conservan el nombre de la fuente como alias de búsqueda. Las variedades cromáticas y las variedades de talla o manto aún no están incorporadas como opciones propias. [FCI](https://fci.be/es/Nomenclature/Default.aspx) · [FIFe](https://fifeweb.org/cats/breeds/)
 
-Cada especie incluye además las tres opciones de negocio Mestizo / cruce, No lo sé y Otra raza. El listado de gestión permite consultar ambas especies, buscar, editar nombres y alias, y retirar o recuperar una raza sin cambiar su identificador.
+Cada especie incluye además las tres opciones de negocio Mestizo, Otra raza y Desconocida. El listado de gestión permite consultar ambas especies, buscar, editar nombres y alias, y retirar o recuperar una raza sin cambiar su identificador.
 
 ## Ampliación española y nombres documentados
 

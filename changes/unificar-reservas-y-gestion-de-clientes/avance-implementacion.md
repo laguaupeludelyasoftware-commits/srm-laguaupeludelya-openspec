@@ -1,4 +1,12 @@
-# Punto de reanudación del 17/12/2026
+# Avance del 18/12/2026
+
+- Acceso de gestión, validación de raza, ajustes de mantos y pesos y botón de Instagram. API ab244dc y web 2a045a2, bf21ca5, 19d067a y a2893fe.
+- Agenda con franjas libres sin texto visible y nombre accesible. Web 7b5d122. Pruebas dirigidas en móvil y escritorio.
+- [Tarifas por mascota](../configurar-catalogo-para-calculo-de-tarifas/specs/catalogo-datos-calculo/spec.md). API c0cca8f y web 4032c13. El editor sustituye el alta en lote por una tarifa con varias razas y mantos. Aplicar V59 con la API antes de publicar la web.
+- Verificación local de tarifas con 56 pruebas de API, 10 unitarias web, compilación de producción y prueba de navegador con API simulada en móvil, tableta y escritorio. Sigue pendiente contrastar el tarifario completo y ensayar reservas en ambos canales. Revisar en particular las reglas solapadas por manto.
+
+## Historial del 17/12/2026
+
 
 ## Configuración por Nazaret y estado vacío de Servicios
 
@@ -69,7 +77,7 @@ La tabla anterior cubre autenticación, clientes, mascotas, cálculo, horarios, 
 
 ## Resto de cambios abiertos
 
-* **configurar-catalogo-para-calculo-de-tarifas**. [Informe](../configurar-catalogo-para-calculo-de-tarifas/cruce-registros.md) y CSV de contraste parcial. 1.1–1.6 siguen pendientes de conciliación completa, estados y versiones, talla, pelo, manto, peso, límites, igualas y autorizaciones. No deducir precios por clasificación de raza. 2.1–2.3 cuentan con migraciones, referencias, gestión y recuento de usos, selector y alias. Verificar repetición sin pisar cambios de Nazaret y retirada o reasignación. 3.1–3.3 incluyen alta en lote de reglas por raza con prioridades consecutivas y simulador en CatalogVariants y variants/simulate con presupuesto actual y borrador, coincidencias y ausencia de cobertura. Falta comparar la matriz completa de precios, horquillas, duración y disponibilidad. 4.1–4.3 requieren copia de fichas y presupuestos, prueba de reversión y aceptación explícita de diferencias antes de activar otro motor. Se conserva el cálculo vigente.
+* **configurar-catalogo-para-calculo-de-tarifas**. [Informe](../configurar-catalogo-para-calculo-de-tarifas/cruce-registros.md) y CSV de contraste parcial. 1.1–1.6 siguen pendientes de conciliación completa, estados y versiones, talla, pelo, manto, peso, límites, igualas y autorizaciones. No deducir precios por clasificación de raza. 2.1–2.3 cuentan con migraciones, referencias, gestión y recuento de usos, selector y alias. Verificar repetición sin pisar cambios de Nazaret y retirada o reasignación. 3.1–3.3 incluían inicialmente alta en lote por raza (sustituida en el editor el 18/12) y simulador en CatalogVariants y variants/simulate con presupuesto actual y borrador, coincidencias y ausencia de cobertura. Falta comparar la matriz completa de precios, horquillas, duración y disponibilidad. 4.1–4.3 requieren copia de fichas y presupuestos, prueba de reversión y aceptación explícita de diferencias antes de activar otro motor. Se conserva el cálculo vigente.
 * **ajustar-servicios-y-reservas 4.1**. Revisar tarifario-inicial.json frente a precios publicados, casos sin raza o manto, nudos, tramos, mantenimiento y conservación de importes históricos.
 * **gestion-nazaret 5.1 y 5.3**. Configurar emisor y plantillas aprobadas de recordatorio y APP_WHATSAPP_NOTICE_TEMPLATE con título, detalles y enlace. FAILED reintenta a los 10 minutos. UNKNOWN requiere revisión antes de repetir WhatsApp. Aceptación del proveedor no acredita entrega. Falta destinatario autorizado y prueba real.
 * **dar-control-del-negocio-a-nazaret 4.2**. Falta edición en iPad físico y contraste público desde móvil y escritorio.

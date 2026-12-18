@@ -6,8 +6,10 @@ La agenda SHALL representar por día y semana el horario efectivo de Madrid, inc
 
 #### Scenario: Selección de una franja
 
-- **WHEN** Nazaret pasa el cursor por una hora libre
-- **THEN** se resalta el intervalo con hora y acción de añadir. Al pulsar se abre el panel lateral con ese día y hora. En móvil se puede tocar directamente y con teclado se puede seleccionar sin usar el ratón.
+- **WHEN** Nazaret consulta la agenda diaria o semanal en móvil, tableta o escritorio
+- **THEN** los huecos libres conservan las divisiones del intervalo configurado y quedan en blanco, sin repetir el signo «+» ni la hora en cada hueco
+- **AND** al pasar el cursor o enfocar con el teclado se resalta la franja. Su nombre accesible indica la acción de añadir cita, el día y la hora
+- **AND** al hacer clic, tocar o activar el hueco con el teclado se abre el panel con ese día y hora. La franja sigue admitiendo el arrastre de citas
 - **AND** los descansos entre turnos aparecen en un tono más oscuro, distinguiendo también cierres, bloqueos, pendientes y confirmadas mediante etiquetas o indicadores. No se puede iniciar una reserva sobre tiempo indisponible.
 
 #### Scenario: Alta manual

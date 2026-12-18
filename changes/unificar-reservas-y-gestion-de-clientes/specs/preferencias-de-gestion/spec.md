@@ -4,6 +4,11 @@
 
 El sistema SHALL ofrecer únicamente en el acceso de Nazaret la opción voluntaria de recordar el dispositivo durante 30 días.
 
+#### Scenario: Presentar el acceso de gestión
+
+- **WHEN** Nazaret abre el formulario de acceso
+- **THEN** la casilla muestra únicamente «Recordar en este dispositivo» y el botón «Entrar» queda debajo en cualquier ancho de pantalla.
+
 #### Scenario: Reabrir el navegador
 
 - **WHEN** Nazaret marcó la opción y vuelve dentro del plazo con sesión válida y permisos vigentes

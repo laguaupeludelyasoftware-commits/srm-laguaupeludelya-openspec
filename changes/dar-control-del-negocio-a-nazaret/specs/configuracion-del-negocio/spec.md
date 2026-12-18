@@ -49,7 +49,7 @@ Nazaret SHALL poder elegir el orden y los destacados del catálogo público, el 
 #### Scenario: Publicar o cambiar Instagram
 - **WHEN** Nazaret guarda un usuario de Instagram válido con o sin @ en Contacto de la web
 - **THEN** la landing muestra Ver Instagram junto a llamada y WhatsApp en la esquina flotante y junto al horario
-- **AND** el botón abre el perfil en otra pestaña
+- **AND** el botón abre el perfil en otra pestaña y muestra texto e icono blancos sobre fondo marrón (#825235), que se oscurece al pasar el cursor (#603A25)
 
 #### Scenario: Ocultar Instagram
 - **WHEN** el usuario de Instagram está vacío

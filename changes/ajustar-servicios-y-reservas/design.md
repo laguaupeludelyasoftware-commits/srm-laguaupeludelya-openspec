@@ -25,7 +25,7 @@ El catálogo ya publica servicios configurados por Nazaret y aplica una variante
 ## Risks / Trade-offs
 
 - Las solicitudes pendientes ocupan capacidad hasta que se resuelven. La agenda y el panel deben hacer visible ese estado.
-- La raza hoy es texto libre. Una selección reconocible con opción de mestizo, otra raza y desconocida ayuda a aplicar las tarifas sin perder los datos de fichas existentes.
+- La raza se valida contra el catálogo de la especie. Mestizo, Otra raza y Desconocida son opciones explícitas. Las tarifas admiten varias razas y mantos bajo una misma prioridad.
 - Las cifras ambiguas del PDF requieren revisión antes de publicar la tarifa afectada.
 
 ## Configuración desde el panel

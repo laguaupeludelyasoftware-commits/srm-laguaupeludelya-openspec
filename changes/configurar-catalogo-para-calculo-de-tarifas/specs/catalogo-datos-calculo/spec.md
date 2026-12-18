@@ -14,14 +14,24 @@ El sistema SHALL almacenar los valores de cálculo configurables en un catálogo
 - **THEN** el panel muestra sus usos y, al confirmar, la excluye de nuevas selecciones
 - **AND** las fichas y tarifas que ya la usan conservan la referencia hasta una reasignación explícita. El borrado definitivo solo se permite para entradas sin referencias.
 
+#### Scenario: Editar mantos y pesos por especie
+- **WHEN** Nazaret abre «Mantos y pesos» y elige Perro o Gato
+- **THEN** el panel separa el intervalo de peso de la lista de mantos. Alinea mínimo, máximo e incremento en una fila cuando hay espacio y los apila en pantallas estrechas
+- **AND** permite escribir un manto por línea y avisa antes de retirar opciones al guardar. Las fichas y tarifas guardadas conservan sus valores.
+
 ### Requirement: Selección guiada de los datos de la mascota
 
 El sistema SHALL mostrar opciones válidas para los datos de cálculo en el registro, la ficha y las altas desde gestión. Los selectores y la API SHALL validar las dependencias entre sus valores.
 
 #### Scenario: Buscar y seleccionar raza
 - **WHEN** el cliente o Nazaret abre el selector de raza tras elegir una especie
-- **THEN** aparece primero Mestizo / cruce, las razas se ordenan alfabéticamente en español y se puede buscar por etiqueta o alias sin distinguir tildes ni mayúsculas
-- **AND** No lo sé y Otra raza permanecen disponibles si no hay resultados. Solo se guarda una opción confirmada y una nota de Otra raza puede quedar disponible para revisión.
+- **THEN** el selector ofrece Mestizo, Otra raza y Desconocida, seguidas de las razas ordenadas alfabéticamente en español. Permite buscar por nombre, alias o variedad sin distinguir tildes ni mayúsculas
+- **AND** la ficha requiere una raza del catálogo de la especie o una opción general. La variedad debe pertenecer a la raza elegida.
+
+#### Scenario: Rechazar una raza inventada
+- **WHEN** se introduce un nombre ajeno al catálogo y a las opciones generales en una ficha, una tarifa o una simulación
+- **THEN** el formulario pide elegir una opción válida y la API rechaza también el envío sin identificador. Un alias sirve para buscar la raza que se guardará
+- **AND** el campo vacío en la tarifa admite cualquier raza. En el simulador se usa la primera raza de la tarifa si la hay.
 
 #### Scenario: Seleccionar variedad, manto y peso
 - **WHEN** el cliente o Nazaret completa la ficha
@@ -40,13 +50,39 @@ El panel SHALL permitir a Nazaret configurar las condiciones que afectan al prec
 #### Scenario: Encontrar la regla aplicable
 - **WHEN** se simula o se calcula un presupuesto con especie, raza, variedad si corresponde, manto y peso
 - **THEN** el motor aplica la regla específica compatible antes que Cualquier raza y usa la prioridad configurada entre reglas del mismo nivel
-- **AND** Cualquier raza incluye Mestizo / cruce, No lo sé y Otra raza. El editor permite seleccionar varias razas o categorías especiales y usa las opciones configuradas para los límites de peso
+- **AND** Cualquier raza incluye Mestizo, Otra raza y Desconocida. El editor usa los límites de peso configurados por especie
 - **AND** los tramos incluyen el límite inferior y excluyen el superior. Si falta una regla compatible, usa el precio base si el servicio lo permite o explica por qué requiere revisión.
+
+#### Scenario: Resolver varias coincidencias
+- **WHEN** más de una tarifa publicada cumple la especie, el peso, la raza y el manto de la mascota
+- **THEN** prevalece la coincidencia con su variedad concreta. Una variedad de otra raza dentro de la misma tarifa no le da preferencia
+- **AND** a igualdad de variedad se prefiere una sola raza frente a varias y estas frente a cualquier raza. A continuación se compara un manto frente a varios y estos frente a cualquier manto
+- **AND** en el mismo nivel gana la prioridad numérica más alta. El simulador y las reservas utilizan el mismo orden.
 
 #### Scenario: Revisar el resultado antes de publicar
 - **WHEN** Nazaret prueba un caso o edita una regla que coincide con otra existente
 - **THEN** el panel muestra qué regla se aplicaría, su precio o rango, su duración y los ajustes que correspondan por extras, nudos, iguala o autorización
 - **AND** identifica solapamientos, casos sin cobertura y cambios de resultado respecto a la configuración vigente para que se puedan revisar antes de publicar.
+
+### Requirement: Una tarifa para varias razas y mantos
+
+El panel SHALL permitir crear y editar una única tarifa por servicio con hasta 50 selecciones de raza o variedad y hasta 60 mantos. Todas las combinaciones comparten nombre, precio o rango, duración aplicable, prioridad, límites de peso y estado de publicación.
+
+#### Scenario: Combinar selecciones
+- **WHEN** Nazaret elige tres razas y marca dos mantos en el desplegable
+- **THEN** una sola tarifa cubre las seis combinaciones que cumplan las demás condiciones. Basta con una coincidencia en cada lista y una lista vacía deja ese criterio sin restringir
+- **AND** el simulador compara un único borrador con la tarifa vigente y cada tarifa coincidente se muestra una sola vez.
+
+#### Scenario: Editar las condiciones sin duplicar la tarifa
+- **WHEN** Nazaret vuelve a abrir la tarifa
+- **THEN** puede quitar individualmente las etiquetas de raza y variedad, añadir otras y marcar o desmarcar mantos. La última raza válida del buscador también se incluye al guardar
+- **AND** cambiar de especie vacía ambas selecciones. Se rechazan mantos repetidos, selecciones duplicadas y combinar una raza completa con una variedad de esa misma raza
+- **AND** guardar actualiza la misma tarifa y todas sus combinaciones para futuros cálculos. Las citas guardadas conservan sus condiciones.
+
+#### Scenario: Conservar tarifas anteriores
+- **WHEN** se habilita la selección múltiple en un catálogo existente
+- **THEN** cada tarifa anterior conserva su identidad, prioridad y condiciones. Las tarifas independientes no se fusionan automáticamente
+- **AND** el recuento de usos de razas y variedades incluye también las selecciones adicionales. Al eliminar la tarifa se eliminan sus asociaciones.
 
 ### Requirement: Carga inicial verificable para perros y gatos
 

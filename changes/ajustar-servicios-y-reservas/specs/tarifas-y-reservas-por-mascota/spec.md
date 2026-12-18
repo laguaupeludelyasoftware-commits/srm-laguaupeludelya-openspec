@@ -19,6 +19,7 @@ El sistema SHALL permitir a Nazaret buscar y eliminar tarifas publicadas o desac
 #### Scenario: Buscar en el listado del servicio
 - **WHEN** Nazaret escribe en el buscador
 - **THEN** el listado se filtra por nombre, especie, raza, manto, tramo de peso o estado, sin distinguir mayúsculas ni tildes
+- **AND** buscar por cualquiera de las razas, variedades o mantos de una misma tarifa devuelve una sola fila con todas las selecciones
 - **AND** cada resultado muestra sus condiciones, precio o rango, duración aplicable, prioridad y estado
 
 #### Scenario: Confirmar el borrado
@@ -44,8 +45,8 @@ El sistema SHALL mostrar el precio o la horquilla orientativa y el tiempo antes 
 
 #### Scenario: Tarifa por raza y por peso
 - **WHEN** se calcula el presupuesto para una raza con precio específico
-- **THEN** se aplica su tarifa con independencia de si el ejemplar es toy o estándar
-- **AND** para mestizos y razas sin tarifa específica, se aplica la regla de peso y manto correspondiente
+- **THEN** la tarifa de raza cubre todas sus variedades salvo que coincida una regla más específica para la variedad de la mascota
+- **AND** si ninguna tarifa de raza o categoría especial coincide, se buscan las reglas generales compatibles con la especie, el peso y el manto
 
 #### Scenario: Datos desconocidos
 - **WHEN** el cliente desconoce tanto la raza como el manto y el servicio o su servicio habitual exige una tarifa compatible
